@@ -1,0 +1,11 @@
+[project]
+name = "my-gpt2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+dependencies = [
+    "einops>=0.8.2",
+    "ipykernel>=7.2.0",
+    "matplotlib>=3.10.9",
+    "tiktoken>=0.13.0",
+]
